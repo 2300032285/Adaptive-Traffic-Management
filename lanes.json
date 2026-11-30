@@ -1,0 +1,11 @@
+{
+  "_comment": "Each lane is a polygon of [x, y] pixel points, defined for a 1280x720 frame. Edit these to match your traffic_video.mp4 — points can be found by pausing the video and reading pixel coordinates. Order does not matter as long as the polygon is closed logically (points listed in order around the shape).",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "lanes": {
+    "Lane 1": [[0, 0], [640, 0], [640, 360], [0, 360]],
+    "Lane 2": [[640, 0], [1280, 0], [1280, 360], [640, 360]],
+    "Lane 3": [[0, 360], [640, 360], [640, 720], [0, 720]],
+    "Lane 4": [[640, 360], [1280, 360], [1280, 720], [640, 720]]
+  }
+}
